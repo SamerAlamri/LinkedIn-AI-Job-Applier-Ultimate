@@ -1,0 +1,3 @@
+# Two runs per day (08:30 and 20:00, server timezone Asia/Riyadh)
+30 8 * * * $HOME/agents/LinkedIn-AI-Job-Applier-Ultimate/run_daily.sh
+0 20 * * * $HOME/agents/LinkedIn-AI-Job-Applier-Ultimate/run_daily.sh
